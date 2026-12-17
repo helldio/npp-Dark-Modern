@@ -10,7 +10,6 @@ setlocal
 set "THEME_NAME=Dark+ Modern.xml"
 set "THEME_DIR=%AppData%\Notepad++\themes"
 
-set "UDL_SRC=plugins\markdown-dark.xml"
 set "UDL_DIR=%AppData%\Notepad++\userDefineLangs"
 
 set "PLUGIN_SRC=plugins\CSVLint.xml"
@@ -27,12 +26,19 @@ copy /y "%~dp0%THEME_NAME%" "%THEME_DIR%\" >nul
 if %errorlevel% neq 0 ( echo   [FAILED] Theme & set "ERRORS=1" ) else echo   [OK] Theme ^-^> %THEME_DIR%
 
 :: ----------------------------------------------------------
-:: UDL (Markdown)
+:: User Defined Languages
 :: ----------------------------------------------------------
 echo Installing UDL files...
 if not exist "%UDL_DIR%" mkdir "%UDL_DIR%"
-copy /y "%~dp0%UDL_SRC%" "%UDL_DIR%\" >nul
-if %errorlevel% neq 0 ( echo   [FAILED] %UDL_SRC% & set "ERRORS=1" ) else echo   [OK] %UDL_SRC% ^-^> %UDL_DIR%
+for %%F in (markdown-dark.xml autohotkey-dark.xml) do (
+    copy /y "%~dp0plugins\%%F" "%UDL_DIR%\" >nul
+    if errorlevel 1 (
+        echo   [FAILED] %%F
+        set "ERRORS=1"
+    ) else (
+        echo   [OK] %%F ^-^> %UDL_DIR%
+    )
+)
 
 :: ----------------------------------------------------------
 :: Plugin config (CSVLint)
