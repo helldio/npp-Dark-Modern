@@ -43,3 +43,8 @@ The easiest way to install the theme is by cloning or downloading the repository
 3. Restart Notepad++.
 4. Select the theme in **Settings > Style Configurator**.
 
+## Contributing
+
+If you're adding or updating syntax highlighting, please read the
+[contribution guidelines](CONTRIBUTING.md) for palette, token styling, and testing.
+
