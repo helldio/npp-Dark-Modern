@@ -30,7 +30,7 @@ if %errorlevel% neq 0 ( echo   [FAILED] Theme & set "ERRORS=1" ) else echo   [OK
 :: ----------------------------------------------------------
 echo Installing UDL files...
 if not exist "%UDL_DIR%" mkdir "%UDL_DIR%"
-for %%F in (markdown-dark.xml autohotkey-dark.xml) do (
+for %%F in (markdown-dark.xml autohotkey-dark.xml adguard-dark.xml) do (
     copy /y "%~dp0plugins\%%F" "%UDL_DIR%\" >nul
     if errorlevel 1 (
         echo   [FAILED] %%F
