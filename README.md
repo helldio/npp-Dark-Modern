@@ -24,10 +24,12 @@ The easiest way to install the theme is by cloning or downloading the repository
 1. Clone or download this repository.
 2. Run `install.cmd`. It will automatically copy all files to the correct locations:
    - **Theme** → `%AppData%\Notepad++\themes\`
-   - **Markdown and AutoHotkey UDLs** → `%AppData%\Notepad++\userDefineLangs\`
+   - **Markdown, AutoHotkey, and AdGuard Filters UDLs** → `%AppData%\Notepad++\userDefineLangs\`
    - **CSVLint plugin config** → `%AppData%\Notepad++\plugins\config\`
 
    Any missing directories are created automatically. Each step reports `[OK]` or `[FAILED]` so you can spot any issues at a glance.
+
+   To highlight an AdGuard filter file, select **AdGuard Filters (Dark)** from the **Language** menu.
 
 ### Method 2: Import
 1. Download the [`Dark+ Modern.xml`](Dark%2B%20Modern.xml) file (or **Right Click** [`HERE`](https://raw.githubusercontent.com/helldio/npp-Dark-Modern/main/Dark%2B%20Modern.xml) and select **Save Link As...**).

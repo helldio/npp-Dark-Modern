@@ -33,8 +33,11 @@ UDL files define a custom lexer directly inside Notepad++, with no plugin requir
 |---|---|
 | `markdown-dark.xml` | Markdown |
 | `autohotkey-dark.xml` | AutoHotkey |
+| `adguard-dark.xml` | AdGuard Filters |
 
 **Installation:** Copy the UDL files you want to `%AppData%\Notepad++\userDefineLangs\`, then restart Notepad++. Markdown (`.md`) and AutoHotkey (`.ahk`) files will be highlighted automatically when their UDLs are installed.
+
+To highlight an AdGuard filter file, select **AdGuard Filters (Dark)** from the **Language** menu.
 
 ---
 
