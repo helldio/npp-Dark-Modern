@@ -46,5 +46,6 @@ The easiest way to install the theme is by cloning or downloading the repository
 ## Contributing
 
 If you're adding or updating syntax highlighting, please read the
-[contribution guidelines](CONTRIBUTING.md) for palette, token styling, and testing.
+[contribution guidelines](CONTRIBUTING.md) for token styling and testing.
+See the [palette reference](docs/palette.md) for the theme's colors and examples of their use.
 
