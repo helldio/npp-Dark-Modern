@@ -4,6 +4,8 @@
 
 Use only colors already defined in [Dark+ Modern.xml](Dark%2B%20Modern.xml). This applies to the main theme, User Defined Languages (UDLs), and plugin styles, including foregrounds and backgrounds. Match the existing default foreground and editor background when defining styles for plain text.
 
+See the [palette reference](docs/palette.md) for the full list of colors and examples of where the theme uses them.
+
 ## Preserve the meaning of each color
 
 Choose colors by the meaning of the token. For a new language or lexer, look for the equivalent token in an existing language and follow that mapping.
